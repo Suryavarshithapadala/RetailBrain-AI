@@ -1,0 +1,23 @@
+Task 01 validation summary
+==========================
+PASS: two_stores
+PASS: at_least_two_products
+PASS: two_purchase_channels
+PASS: two_consecutive_weeks
+PASS: unique_order_ids_in_transaction_register
+PASS: all_order_items_reference_orders
+PASS: all_order_items_reference_products
+PASS: 28_expected_store_day_reports
+PASS: one_missing_report
+PASS: one_confirmed_zero_sales_report
+PASS: discount_present
+PASS: large_college_event_order_present
+PASS: duplicate_upload_evidence_present
+SUMMARY: 2 stores, 3 products, 55 unique orders, 56 order lines, 27 received reports, 1 missing report.
+
+Business: Nisha's Bread Basket (fictional)
+Reporting period: 2026-12-07 to 2026-12-20
+Gross sales (synthetic): INR 7210
+Discounts (synthetic): INR 10
+Net sales (synthetic): INR 7200
+Total units (synthetic): 148

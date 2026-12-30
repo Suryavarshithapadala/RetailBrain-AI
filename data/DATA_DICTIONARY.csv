@@ -1,0 +1,8 @@
+﻿file_name,key_or_relationship,description
+stores.csv,store_id,Unique store identifier; primary key.
+products.csv,product_id,Unique product identifier; primary key.
+orders.csv,order_id,Unique business transaction identifier; primary key in the transaction register.
+order_items.csv,order_item_id,Unique line identifier; order_id links to orders.csv and product_id links to products.csv.
+raw_order_uploads.csv,raw_record_id,One row per uploaded source record; repeated order_id across upload rows is intentionally retained as provenance evidence.
+daily_reports.csv,report_id,One row for each report actually received; includes a confirmed zero-sales report.
+report_tracker.csv,store_id + business_date,"One expected report per store per business date; missing report is represented as MISSING, not as zero sales."
