@@ -1,0 +1,18 @@
+Task,Project path(s),Purpose,Evidence type / note
+Task 01,data/reference/stores.csv; data/reference/products.csv; data/raw/; data/DATA_DICTIONARY.csv,Synthetic source and reference records,Original data
+Task 01,src/validate_task01.py; reports/task01_validation_output.txt; reports/task01_validation_summary.txt,Dataset validation and result,Script and output
+Task 01,documentation/Task_01_Technical_Document.md; documentation/RetailBrain_AI_L0_Task01.pdf; documentation/RetailBrain_AI_L0_Task01.docx,Technical explanation and formatted report,Documentation; check personal-name/date placeholders
+Task 02,src/build_task02_preliminary.py,Builds combined preliminary dataset and summary,Script
+Task 02,data/processed/preliminary_combined_order_items.csv,Combined order-item-level dataset,Generated output
+Task 02,reports/task02_preliminary_summary.md; reports/task02_preliminary_summary.csv; reports/task02_preliminary_snapshot.csv,Preliminary figures and snapshot,Reports
+Task 03,documentation/task03_data_inspection_report.md; reports/task03_issue_log.csv,"Issue inspection, evidence and follow-up log",Documented analysis; no separate script listed
+Task 04,src/clean_task04.py; documentation/task04_cleaning_documentation.md,Evidence-based cleaning method and decisions,Script and documentation
+Task 04,data/processed/cleaned_orders.csv; data/processed/cleaned_order_items.csv; data/processed/cleaned_upload_audit.csv; data/processed/cleaning_decision_log.csv; data/processed/cleaned_report_tracker.csv; data/processed/cleaned_daily_reports.csv,Separate cleaned copies and audit trail,Generated outputs
+Task 05,src/verify_task05.py; documentation/task05_verification_method.md,Independent verification method,Script and documentation
+Task 05,reports/task05_daily_reconciliation.csv; reports/task05_independent_verification.csv; reports/task05_verification_summary.md,Daily reconciliation and verification results,Reports
+Task 06,src/test_task06.py; documentation/task06_question_testing.md,"Owner-question, wording and change-test method",Script and documentation
+Task 06,reports/task06_owner_questions.csv; reports/task06_wording_tests.csv; reports/task06_change_reproduction.csv; reports/task06_test_summary.md,"Question tests, wording tests and scenario results",Reports
+Task 06,data/processed/task06_tests/baseline_copy/; data/processed/task06_tests/scenario_without_college_event/; data/processed/task06_tests/restored_copy/,"Separate baseline, scenario and restored copies",Generated outputs
+Task 07,documentation/task07_reproducibility_guide.md,Instructions to rerun and review Tasks 01–06,This deliverable
+Task 07,documentation/task07_video_script.md,Camera-facing presentation guide and checklist,Recording still required
+Task 07,reports/task07_evidence_index.csv,Index of project evidence and purpose,This deliverable
