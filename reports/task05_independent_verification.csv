@@ -1,0 +1,3 @@
+﻿store_id,store_name,period,date_range,order_register_orders,order_register_units,order_register_gross_inr,order_register_discount_inr,order_register_net_inr,daily_report_orders,daily_report_units,daily_report_gross_inr,daily_report_discount_inr,daily_report_net_inr,all_daily_rows_match
+ST01,College Corner,Week 1,2026-12-07 to 2026-12-13,13,63,2920,10,2910,13,63,2920,10,2910,True
+ST01,College Corner,Week 2,2026-12-14 to 2026-12-20,14,29,1560,0,1560,14,29,1560,0,1560,True
