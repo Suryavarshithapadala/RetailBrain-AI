@@ -1,0 +1,19 @@
+﻿source_view,store_id,store_name,period,source_records,orders_or_reported_orders,units_or_reported_units,gross_sales_inr,discounts_inr,net_sales_inr
+Order register,ST01,College Corner,Week 1 (07-13 Dec),13,13,63,2920.00,10.00,2910.00
+Order register,ST01,College Corner,Week 2 (14-20 Dec),14,14,29,1560.00,0.00,1560.00
+Order register,ST01,College Corner,All 14 days,27,27,92,4480.00,10.00,4470.00
+Order register,ST02,Family Fresh,Week 1 (07-13 Dec),14,14,27,1330.00,0.00,1330.00
+Order register,ST02,Family Fresh,Week 2 (14-20 Dec),14,14,29,1400.00,0.00,1400.00
+Order register,ST02,Family Fresh,All 14 days,28,28,56,2730.00,0.00,2730.00
+Order register,ALL,All stores,Week 1 (07-13 Dec),27,27,90,4250.00,10.00,4240.00
+Order register,ALL,All stores,Week 2 (14-20 Dec),28,28,58,2960.00,0.00,2960.00
+Order register,ALL,All stores,All 14 days,55,55,148,7210.00,10.00,7200.00
+Received daily reports,ST01,College Corner,Week 1 (07-13 Dec),7,13,63,2920.00,10.00,2910.00
+Received daily reports,ST01,College Corner,Week 2 (14-20 Dec),7,14,29,1560.00,0.00,1560.00
+Received daily reports,ST01,College Corner,All 14 days,14,27,92,4480.00,10.00,4470.00
+Received daily reports,ST02,Family Fresh,Week 1 (07-13 Dec),7,14,27,1330.00,0.00,1330.00
+Received daily reports,ST02,Family Fresh,Week 2 (14-20 Dec),6,12,26,1230.00,0.00,1230.00
+Received daily reports,ST02,Family Fresh,All 14 days,13,26,53,2560.00,0.00,2560.00
+Received daily reports,ALL,All stores,Week 1 (07-13 Dec),14,27,90,4250.00,10.00,4240.00
+Received daily reports,ALL,All stores,Week 2 (14-20 Dec),13,26,55,2790.00,0.00,2790.00
+Received daily reports,ALL,All stores,All 14 days,27,53,145,7040.00,10.00,7030.00

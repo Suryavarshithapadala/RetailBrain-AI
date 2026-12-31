@@ -1,0 +1,57 @@
+﻿order_item_id,order_id,business_date,week,store_id,store_name,customer_id,channel,order_type,product_id,product_name,quantity,unit_price_inr,line_total_inr,order_gross_inr,order_discount_inr,order_net_inr,daily_report_status,daily_report_id,upload_record_ids,upload_source_files,upload_record_count
+ITEM-0001,ORD-1001,2026-12-07,Week 1 (07-13 Dec),ST01,College Corner,CUST-001,Counter,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261207,RAW-0001,counter_upload_week1.csv,1
+ITEM-0002,ORD-1002,2026-12-07,Week 1 (07-13 Dec),ST01,College Corner,CUST-002,Online,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261207,RAW-0003,counter_upload_week1.csv,1
+ITEM-0003,ORD-1003,2026-12-07,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-002,Online,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261207,RAW-0002,counter_upload_week1.csv,1
+ITEM-0004,ORD-1004,2026-12-07,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-003,Counter,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261207,RAW-0004,counter_upload_week1.csv,1
+ITEM-0005,ORD-1005,2026-12-08,Week 1 (07-13 Dec),ST01,College Corner,CUST-021,Online,Regular,PR01,White Bread,2,40,80,80,0,80,RECEIVED,RPT-ST01-20261208,RAW-0005,counter_upload_week1.csv,1
+ITEM-0006,ORD-1006,2026-12-08,Week 1 (07-13 Dec),ST01,College Corner,CUST-022,Counter,Regular,PR01,White Bread,2,40,80,80,0,80,RECEIVED,RPT-ST01-20261208,RAW-0007,counter_upload_week1.csv,1
+ITEM-0007,ORD-1007,2026-12-08,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-005,Counter,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261208,RAW-0006,counter_upload_week1.csv,1
+ITEM-0008,ORD-1008,2026-12-08,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-006,Online,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261208,RAW-0008,counter_upload_week1.csv,1
+ITEM-0009,ORD-1009,2026-12-09,Week 1 (07-13 Dec),ST01,College Corner,CUST-007,Counter,Regular,PR03,Multigrain Bread,3,60,180,180,10,170,RECEIVED,RPT-ST01-20261209,RAW-0009|RAW-0056,counter_upload_week1.csv|manual_reupload_week1.csv,2
+ITEM-0010,ORD-1010,2026-12-09,Week 1 (07-13 Dec),ST01,College Corner,CUST-008,Online,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261209,RAW-0011,counter_upload_week1.csv,1
+ITEM-0011,ORD-1011,2026-12-09,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-008,Online,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261209,RAW-0010,counter_upload_week1.csv,1
+ITEM-0012,ORD-1012,2026-12-09,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-009,Counter,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261209,RAW-0012,counter_upload_week1.csv,1
+ITEM-0013,ORD-1013,2026-12-10,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-011,Counter,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261210,RAW-0013,counter_upload_week1.csv,1
+ITEM-0014,ORD-1014,2026-12-10,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-012,Online,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261210,RAW-0014,counter_upload_week1.csv,1
+ITEM-0015,ORD-1015,2026-12-11,Week 1 (07-13 Dec),ST01,College Corner,CUST-013,Counter,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261211,RAW-0015,counter_upload_week1.csv,1
+ITEM-0016,ORD-1016,2026-12-11,Week 1 (07-13 Dec),ST01,College Corner,CUST-014,Online,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261211,RAW-0017,counter_upload_week1.csv,1
+ITEM-0017,ORD-1017,2026-12-11,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-014,Online,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261211,RAW-0016,counter_upload_week1.csv,1
+ITEM-0018,ORD-1018,2026-12-11,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-015,Counter,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261211,RAW-0018,counter_upload_week1.csv,1
+ITEM-0019,ORD-1019,2026-12-12,Week 1 (07-13 Dec),ST01,College Corner,CUST-016,Online,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261212,RAW-0020,counter_upload_week1.csv,1
+ITEM-0020,ORD-1020,2026-12-12,Week 1 (07-13 Dec),ST01,College Corner,CUST-017,Counter,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261212,RAW-0022,counter_upload_week1.csv,1
+ITEM-0021,ORD-1021,2026-12-12,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-017,Counter,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261212,RAW-0021,counter_upload_week1.csv,1
+ITEM-0022,ORD-1022,2026-12-12,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-018,Online,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261212,RAW-0023,counter_upload_week1.csv,1
+ITEM-0023,ORD-1023,2026-12-13,Week 1 (07-13 Dec),ST01,College Corner,CUST-001,Counter,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261213,RAW-0024,counter_upload_week1.csv,1
+ITEM-0024,ORD-1024,2026-12-13,Week 1 (07-13 Dec),ST01,College Corner,CUST-002,Online,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261213,RAW-0026,counter_upload_week1.csv,1
+ITEM-0025,ORD-1025,2026-12-13,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-002,Online,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261213,RAW-0025,counter_upload_week1.csv,1
+ITEM-0026,ORD-1026,2026-12-13,Week 1 (07-13 Dec),ST02,Family Fresh,CUST-003,Counter,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261213,RAW-0027,counter_upload_week1.csv,1
+ITEM-0027,ORD-1027,2026-12-14,Week 2 (14-20 Dec),ST01,College Corner,CUST-004,Online,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261214,RAW-0028,sales_export_week2.csv,1
+ITEM-0028,ORD-1028,2026-12-14,Week 2 (14-20 Dec),ST01,College Corner,CUST-005,Counter,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261214,RAW-0030,sales_export_week2.csv,1
+ITEM-0029,ORD-1029,2026-12-14,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-005,Counter,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261214,RAW-0029,sales_export_week2.csv,1
+ITEM-0030,ORD-1030,2026-12-14,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-006,Online,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261214,RAW-0031,sales_export_week2.csv,1
+ITEM-0031,ORD-1031,2026-12-15,Week 2 (14-20 Dec),ST01,College Corner,CUST-007,Counter,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261215,RAW-0032,sales_export_week2.csv,1
+ITEM-0032,ORD-1032,2026-12-15,Week 2 (14-20 Dec),ST01,College Corner,CUST-008,Online,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261215,RAW-0034,sales_export_week2.csv,1
+ITEM-0033,ORD-1033,2026-12-15,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-008,Online,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261215,RAW-0033,sales_export_week2.csv,1
+ITEM-0034,ORD-1034,2026-12-15,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-009,Counter,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261215,RAW-0035,sales_export_week2.csv,1
+ITEM-0035,ORD-1035,2026-12-16,Week 2 (14-20 Dec),ST01,College Corner,CUST-010,Online,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261216,RAW-0036,sales_export_week2.csv,1
+ITEM-0036,ORD-1036,2026-12-16,Week 2 (14-20 Dec),ST01,College Corner,CUST-011,Counter,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261216,RAW-0038,sales_export_week2.csv,1
+ITEM-0037,ORD-1037,2026-12-16,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-011,Counter,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,MISSING,,RAW-0037,sales_export_week2.csv,1
+ITEM-0038,ORD-1038,2026-12-16,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-012,Online,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,MISSING,,RAW-0039,sales_export_week2.csv,1
+ITEM-0039,ORD-1039,2026-12-17,Week 2 (14-20 Dec),ST01,College Corner,CUST-013,Counter,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261217,RAW-0040,sales_export_week2.csv,1
+ITEM-0040,ORD-1040,2026-12-17,Week 2 (14-20 Dec),ST01,College Corner,CUST-014,Online,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261217,RAW-0042,sales_export_week2.csv,1
+ITEM-0041,ORD-1041,2026-12-17,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-014,Online,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261217,RAW-0041,sales_export_week2.csv,1
+ITEM-0042,ORD-1042,2026-12-17,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-015,Counter,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261217,RAW-0043,sales_export_week2.csv,1
+ITEM-0043,ORD-1043,2026-12-18,Week 2 (14-20 Dec),ST01,College Corner,CUST-016,Online,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261218,RAW-0044,sales_export_week2.csv,1
+ITEM-0044,ORD-1044,2026-12-18,Week 2 (14-20 Dec),ST01,College Corner,CUST-017,Counter,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261218,RAW-0046,sales_export_week2.csv,1
+ITEM-0045,ORD-1045,2026-12-18,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-017,Counter,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261218,RAW-0045,sales_export_week2.csv,1
+ITEM-0046,ORD-1046,2026-12-18,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-018,Online,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261218,RAW-0047,sales_export_week2.csv,1
+ITEM-0047,ORD-1047,2026-12-19,Week 2 (14-20 Dec),ST01,College Corner,CUST-001,Counter,Regular,PR01,White Bread,1,40,40,40,0,40,RECEIVED,RPT-ST01-20261219,RAW-0048,sales_export_week2.csv,1
+ITEM-0048,ORD-1048,2026-12-19,Week 2 (14-20 Dec),ST01,College Corner,CUST-002,Online,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261219,RAW-0050,sales_export_week2.csv,1
+ITEM-0049,ORD-1049,2026-12-19,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-002,Online,Regular,PR02,Whole Wheat Bread,1,50,50,50,0,50,RECEIVED,RPT-ST02-20261219,RAW-0049,sales_export_week2.csv,1
+ITEM-0050,ORD-1050,2026-12-19,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-003,Counter,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261219,RAW-0051,sales_export_week2.csv,1
+ITEM-0051,ORD-1051,2026-12-20,Week 2 (14-20 Dec),ST01,College Corner,CUST-004,Online,Regular,PR02,Whole Wheat Bread,2,50,100,100,0,100,RECEIVED,RPT-ST01-20261220,RAW-0052,sales_export_week2.csv,1
+ITEM-0052,ORD-1052,2026-12-20,Week 2 (14-20 Dec),ST01,College Corner,CUST-005,Counter,Regular,PR03,Multigrain Bread,3,60,180,180,0,180,RECEIVED,RPT-ST01-20261220,RAW-0054,sales_export_week2.csv,1
+ITEM-0053,ORD-1053,2026-12-20,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-005,Counter,Regular,PR03,Multigrain Bread,2,60,120,120,0,120,RECEIVED,RPT-ST02-20261220,RAW-0053,sales_export_week2.csv,1
+ITEM-0054,ORD-1054,2026-12-20,Week 2 (14-20 Dec),ST02,Family Fresh,CUST-006,Online,Regular,PR01,White Bread,3,40,120,120,0,120,RECEIVED,RPT-ST02-20261220,RAW-0055,sales_export_week2.csv,1
+ITEM-0055,ORD-1055,2026-12-12,Week 1 (07-13 Dec),ST01,College Corner,ORG-COLLEGE-01,Online,College event bulk order,PR01,White Bread,24,40,960,1760,0,1760,RECEIVED,RPT-ST01-20261212,RAW-0019,counter_upload_week1.csv,1
+ITEM-0056,ORD-1055,2026-12-12,Week 1 (07-13 Dec),ST01,College Corner,ORG-COLLEGE-01,Online,College event bulk order,PR02,Whole Wheat Bread,16,50,800,1760,0,1760,RECEIVED,RPT-ST01-20261212,RAW-0019,counter_upload_week1.csv,1

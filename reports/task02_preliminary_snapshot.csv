@@ -1,0 +1,7 @@
+﻿source_view,store,period,orders_or_reported_orders,units_or_reported_units,gross_sales_inr,discounts_inr,net_sales_inr
+Order register,All stores,All 14 days,55,148,7210,10,7200
+Received daily reports,All stores,All 14 days,53,145,7040,10,7030
+Order register,ST01 - College Corner,All 14 days,27,92,4480,10,4470
+Order register,ST02 - Family Fresh,All 14 days,28,56,2730,0,2730
+Received daily reports,ST01 - College Corner,All 14 days,27,92,4480,10,4470
+Received daily reports,ST02 - Family Fresh,All 14 days,26,53,2560,0,2560
