@@ -1,0 +1,8 @@
+﻿question_id,owner_question,answer_status,answer,evidence,limitation
+Q01,What were total recorded sales after discounts for both stores?,ANSWERABLE_WITH_SCOPE,"Rs. 7,200 net from the 55 order headers in this synthetic order register.",data/raw/orders.csv,"Order-register total, not proof of bank settlement or cash deposited."
+Q02,How many units were recorded as sold?,ANSWERABLE,148 units across 56 item lines.,data/raw/order_items.csv,No inventory ledger is supplied to independently confirm stock movement.
+Q03,Which daily store report was missing at the 10 AM check?,ANSWERABLE,ST02 on 2026-12-16,data/raw/report_tracker.csv,The missing report's own contents cannot be verified because it was not received.
+Q04,How much cash was physically deposited in the bank?,NOT_ANSWERABLE,Not available in the supplied dataset.,No bank deposit or settlement statement supplied.,Order net sales are not equivalent to bank deposits.
+Q05,"What was the profit after ingredient, labour and operating costs?",NOT_ANSWERABLE,Not available in the supplied dataset.,"No cost, payroll or expense records supplied.",Sales revenue alone cannot establish profit.
+Q06,Did every expected daily report arrive?,ANSWERABLE,27 received and 1 missing out of 28 expected store-days.,data/raw/report_tracker.csv,Receipt status does not independently prove every report's underlying accuracy.
+Q07,Which product will be most popular next month?,NOT_ANSWERABLE,A future forecast cannot be established from this 14-day synthetic dataset alone.,Only 7–20 Dec 2026 records supplied.,"Longer history, seasonality and external factors would be needed."

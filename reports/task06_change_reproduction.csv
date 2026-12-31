@@ -1,0 +1,4 @@
+﻿stage,orders,net_sales_inr,action
+Baseline copy,55,7200,Fresh copy from original raw records.
+Scenario copy,54,5440,Excluded ORD-1055 only in a separate analysis copy to test event-order impact.
+Restored copy,55,7200,Re-copied original source records; baseline hash and totals checked.

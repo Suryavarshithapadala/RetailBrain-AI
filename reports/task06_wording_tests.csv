@@ -1,0 +1,5 @@
+﻿test_id,question_wording,interpretation,order_count,net_sales_inr,result
+W01,"What were total net sales from 7 to 20 December, inclusive?",Both boundary dates included; all order types; net amount.,55,7200,BASELINE
+W02,How much did the two stores record in net sales between 7 and 20 December?,Treated as same inclusive date range and same all-order scope as W01.,55,7200,SAME_SCOPE_SAME_RESULT
+W03,"What were net sales from 7 December up to, but not including, 20 December?",End date excluded; this is a genuinely narrower date range.,51,6680,CHANGED_SCOPE_CHANGED_RESULT
+W04,"What were net sales from regular orders only, excluding the college event?",Excludes non-regular order types; not equivalent to all sales.,54,5440,CHANGED_SCOPE_CHANGED_RESULT
